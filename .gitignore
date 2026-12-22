@@ -1,0 +1,7 @@
+*.o
+*.log
+env_inspect.txt
+s40/build/
+s40/dist/
+s40/gpsp_obj*/
+*.gba
